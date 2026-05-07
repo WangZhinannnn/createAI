@@ -33,6 +33,9 @@ release/
 **/electron/secrets.js
 coze-config.json
 
+# 项目模板/素材（仅本地保留，不提交）
+创AI模板材料/
+
 # IDE
 .vscode/*
 !.vscode/extensions.json
